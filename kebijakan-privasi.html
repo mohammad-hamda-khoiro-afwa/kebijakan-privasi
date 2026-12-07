@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kebijakan Privasi – UTS MOH. HAMDA K. A 3420230022</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --mist: #e7edf2;
+    --sheet: #fbfcfd;
+    --ink: #14213d;
+    --ink-soft: #46546e;
+    --teal: #0f766e;
+    --teal-wash: #dcefec;
+    --marigold: #f2c14e;
+    --line: #c9d4de;
+    --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+    --body: "Source Serif 4", Georgia, "Times New Roman", serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --mist: #0d1626;
+      --sheet: #14213d;
+      --ink: #eef2f7;
+      --ink-soft: #aab6c9;
+      --teal: #5fc4b8;
+      --teal-wash: #173a43;
+      --marigold: #f2c14e;
+      --line: #2b3b5c;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 24px; }
+  body {
+    margin: 0;
+    background: var(--mist);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    padding: env(safe-area-inset-top, 0) 0 env(safe-area-inset-bottom, 0);
+  }
+  a { color: var(--teal); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--marigold); outline-offset: 3px; border-radius: 2px; }
+
+  .page {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 40px 24px 64px;
+    display: grid;
+    grid-template-columns: 270px minmax(0, 1fr);
+    gap: 48px;
+  }
+
+  /* Sidebar */
+  .side { position: sticky; top: 24px; align-self: start; }
+  .idcard {
+    background: var(--ink);
+    color: var(--sheet);
+    border-radius: 6px 6px 6px 22px;
+    padding: 22px 20px 20px;
+    margin-bottom: 28px;
+    border-top: 6px solid var(--marigold);
+  }
+  @media (prefers-color-scheme: dark) {
+    .idcard { background: #0a111f; color: #eef2f7; border: 1px solid var(--line); border-top: 6px solid var(--marigold); }
+  }
+  .idcard .tag { font-family: var(--display); font-weight: 700; font-size: .85rem; color: var(--marigold); margin: 0 0 10px; }
+  .idcard .nim { font-family: var(--display); font-weight: 800; font-size: 1.75rem; line-height: 1.1; margin: 0 0 10px; letter-spacing: .01em; }
+  .idcard .nama { font-size: .95rem; line-height: 1.45; margin: 0; opacity: .9; }
+
+  .toc-title { font-family: var(--display); font-weight: 700; font-size: .95rem; margin: 0 0 10px; color: var(--ink-soft); }
+  .toc { list-style: none; margin: 0; padding: 0; border-left: 2px solid var(--line); }
+  .toc a {
+    display: block;
+    padding: 7px 0 7px 16px;
+    margin-left: -2px;
+    border-left: 2px solid transparent;
+    color: var(--ink);
+    text-decoration: none;
+    font-family: var(--display);
+    font-weight: 500;
+    font-size: .95rem;
+  }
+  .toc a:hover { border-left-color: var(--teal); color: var(--teal); }
+
+  /* Document */
+  .doc {
+    background: var(--sheet);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 56px 56px 40px;
+  }
+  .doc h1 {
+    font-family: var(--display);
+    font-weight: 800;
+    font-size: clamp(2.2rem, 5vw, 3.4rem);
+    line-height: 1.02;
+    letter-spacing: -.02em;
+    margin: 0 0 18px;
+  }
+  .lede { color: var(--ink-soft); margin: 0 0 26px; max-width: 62ch; }
+  .meta {
+    display: flex; flex-wrap: wrap; gap: 8px 22px;
+    font-family: var(--display); font-size: .9rem; font-weight: 500;
+    padding: 14px 0; margin: 0 0 30px;
+    border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  }
+  .meta span b { font-weight: 700; }
+
+  .glance {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+    margin: 0 0 44px; padding: 0; list-style: none;
+  }
+  .glance li {
+    background: var(--teal-wash);
+    border-radius: 4px 4px 4px 14px;
+    padding: 14px 16px;
+    font-family: var(--display);
+    font-size: .85rem;
+    color: var(--ink-soft);
+    line-height: 1.35;
+  }
+  .glance li strong { display: block; font-size: 1.1rem; color: var(--ink); margin-top: 2px; }
+
+  section { padding: 30px 0; border-top: 1px solid var(--line); }
+  section:first-of-type { border-top: 0; padding-top: 0; }
+  section h2 {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 1.5rem;
+    line-height: 1.2;
+    margin: 0 0 12px;
+    display: flex; align-items: baseline; gap: 14px;
+  }
+  section h2 .n {
+    flex: none;
+    min-width: 2.1rem; height: 2.1rem;
+    display: inline-grid; place-items: center;
+    background: var(--ink); color: var(--sheet);
+    border-radius: 50%;
+    font-size: 1rem;
+    transform: translateY(-2px);
+  }
+  @media (prefers-color-scheme: dark) { section h2 .n { background: var(--marigold); color: #14213d; } }
+  section p { margin: 0 0 12px; max-width: 66ch; }
+  .note { border-left: 4px solid var(--marigold); padding: 2px 0 2px 14px; }
+
+  .contact { list-style: none; padding: 0; margin: 10px 0 0; }
+  .contact li { padding: 8px 0; border-bottom: 1px dashed var(--line); max-width: 66ch; }
+  .contact li b { font-family: var(--display); display: inline-block; min-width: 76px; }
+
+  footer { margin-top: 18px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: .92rem; }
+
+  @media (max-width: 860px) {
+    .page { grid-template-columns: 1fr; gap: 24px; padding: 20px 14px 48px; }
+    .side { position: static; }
+    .doc { padding: 32px 22px 28px; }
+    .glance { grid-template-columns: 1fr; }
+    .toc { display: flex; flex-wrap: wrap; gap: 4px 18px; border-left: 0; }
+    .toc a { padding: 6px 0; border-left: 0; border-bottom: 2px solid transparent; margin: 0; }
+    .toc a:hover { border-bottom-color: var(--teal); }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <aside class="side">
+    <div class="idcard">
+      <p class="tag">UTS · Pemrograman Mobile</p>
+      <p class="nim">3420230022</p>
+      <p class="nama">MOH. HAMDA KHOIRO AFWA</p>
+    </div>
+    <nav aria-label="Daftar isi">
+      <p class="toc-title">Daftar isi</p>
+      <ol class="toc" style="list-style:none;">
+        <li><a href="#data">Data yang kami kumpulkan</a></li>
+        <li><a href="#penggunaan">Penggunaan data</a></li>
+        <li><a href="#pihak-ketiga">Layanan pihak ketiga</a></li>
+        <li><a href="#anak">Anak-anak</a></li>
+        <li><a href="#kontak">Hubungi kami</a></li>
+      </ol>
+    </nav>
+  </aside>
+
+  <main class="doc">
+    <h1>Kebijakan Privasi</h1>
+    <p class="lede">Privasi Anda penting bagi kami. Halaman ini menjelaskan data apa yang dikumpulkan oleh aplikasi <strong>UTS MOH. HAMDA K. A 3420230022</strong>, untuk apa data itu digunakan, dan pilihan yang Anda miliki. Aplikasi ini dikelola sendiri oleh Moh. Hamda Khoiro Afwa.</p>
+
+    <div class="meta">
+      <span><b>Aplikasi:</b> UTS MOH. HAMDA K. A 3420230022</span>
+      <span><b>Terakhir diperbarui:</b> 7 Desember 2026</span>
+    </div>
+
+    <ul class="glance" aria-label="Ringkasan">
+      <li>Data pribadi sensitif<strong>Tidak dikumpulkan</strong></li>
+      <li>Layanan pihak ketiga<strong>Tidak ada</strong></li>
+      <li>Pengguna<strong>Semua umur</strong></li>
+    </ul>
+
+    <section id="data">
+      <h2><span class="n">1</span>Data yang kami kumpulkan</h2>
+      <p>Aplikasi ini dibuat murni untuk pengumpulan tugas mata kuliah Pemrograman Mobile, sehingga tidak ada data pengguna yang diminta atau disimpan.</p>
+      <p class="note">Aplikasi ini <strong>tidak</strong> mengumpulkan data pribadi sensitif.</p>
+    </section>
+
+    <section id="penggunaan">
+      <h2><span class="n">2</span>Penggunaan data</h2>
+      <p>Saya tidak menggunakan data pengguna, karena aplikasi ini dibuat hanya untuk menampilkan fitur yang dikerjakan di Android Studio.</p>
+    </section>
+
+    <section id="pihak-ketiga">
+      <h2><span class="n">3</span>Layanan pihak ketiga</h2>
+      <p>Tidak ada layanan pihak ketiga yang digunakan, karena aplikasi ini saya buat sendiri sepenuhnya.</p>
+    </section>
+
+    <section id="anak">
+      <h2><span class="n">4</span>Anak-anak</h2>
+      <p>Aplikasi ini ditujukan untuk semua umur, karena tujuannya adalah ditunjukkan kepada dosen mata kuliah.</p>
+    </section>
+
+    <section id="kontak">
+      <h2><span class="n">5</span>Hubungi kami</h2>
+      <p>Jika ada pertanyaan tentang kebijakan ini, hubungi:</p>
+      <ul class="contact">
+        <li><b>Nama</b> Moh. Hamda Khoiro Afwa</li>
+        <li><b>NIM</b> 3420230022</li>
+        <li><b>Email</b> <a href="mailto:hamdaafwa123@gmail.com">hamdaafwa123@gmail.com</a></li>
+        <li><b>Alamat</b> [Kota, Indonesia]</li>
+      </ul>
+    </section>
+
+    <footer>© 2026 Moh. Hamda Khoiro Afwa. Seluruh hak dilindungi.</footer>
+  </main>
+
+</div>
+</body>
+</html>
